@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Repuestos</title>
+
+    <link rel="stylesheet" href="/css/estilos.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>Sistema Taller de Repuestos y Ventas</h1>
+
+    <p>Módulo de Repuestos</p>
+
+</header>
+
+<nav>
+
+    <a href="/">Inicio</a>
+    <a href="/clientes">Clientes</a>
+    <a href="/repuestos">Repuestos</a>
+    <a href="/ventas">Ventas</a>
+
+</nav>
+
+<div class="contenedor">
+
+    <div class="tarjeta">
+
+        <h2>Registrar Repuesto</h2>
+
+        <form id="formRepuesto">
+
+            <input
+                type="text"
+                id="codigo"
+                placeholder="Código"
+                required>
+
+            <br><br>
+
+            <input
+                type="text"
+                id="nombre"
+                placeholder="Nombre"
+                required>
+
+            <br><br>
+
+            <input
+                type="text"
+                id="marca"
+                placeholder="Marca"
+                required>
+
+            <br><br>
+
+            <input
+                type="number"
+                id="precio"
+                placeholder="Precio"
+                required>
+
+            <br><br>
+
+            <input
+                type="number"
+                id="cantidad"
+                placeholder="Cantidad"
+                required>
+
+            <br><br>
+
+            <button type="submit">
+                Guardar Repuesto
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="tarjeta">
+
+        <h2>Repuestos Registrados</h2>
+
+        <table width="100%" border="1">
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+                    <th>Código</th>
+                    <th>Nombre</th>
+                    <th>Marca</th>
+                    <th>Precio</th>
+                    <th>Cantidad</th>
+                    <th>Editar</th>
+                    <th>Eliminar</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tablaRepuestos">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="/js/repuestos.js"></script>
+
+</body>
+
+</html>

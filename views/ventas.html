@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ventas</title>
+
+    <link rel="stylesheet" href="/css/estilos.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>Sistema Taller de Repuestos y Ventas</h1>
+
+    <p>Módulo de Ventas</p>
+
+</header>
+
+<nav>
+
+    <a href="/">Inicio</a>
+    <a href="/clientes">Clientes</a>
+    <a href="/repuestos">Repuestos</a>
+    <a href="/ventas">Ventas</a>
+
+</nav>
+
+<div class="contenedor">
+
+    <div class="tarjeta">
+
+        <h2>Registrar Venta</h2>
+
+        <form id="formVenta">
+
+            <input
+                type="text"
+                id="cliente"
+                placeholder="Cliente"
+                required>
+
+            <br><br>
+
+            <input
+                type="text"
+                id="repuesto"
+                placeholder="Repuesto"
+                required>
+
+            <br><br>
+
+            <input
+                type="number"
+                id="cantidad"
+                placeholder="Cantidad"
+                required>
+
+            <br><br>
+
+            <input
+                type="number"
+                id="total"
+                placeholder="Valor Total"
+                required>
+
+            <br><br>
+
+            <button type="submit">
+                Guardar Venta
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="tarjeta">
+
+        <h2>Ventas Registradas</h2>
+
+        <table width="100%" border="1">
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+                    <th>Cliente</th>
+                    <th>Repuesto</th>
+                    <th>Cantidad</th>
+                    <th>Total</th>
+                    <th>Editar</th>
+                    <th>Eliminar</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tablaVentas">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="/js/ventas.js"></script>
+
+</body>
+
+</html>
